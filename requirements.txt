@@ -1,0 +1,6 @@
+gradio>=5.0,<6.0
+faiss-cpu
+fastembed
+pypdf>=5.0
+groq
+numpy
